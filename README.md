@@ -1,4 +1,12 @@
-# Ventas · Centro de control (v3.2.0)
+# Ventas · Centro de control (v3.2.1)
+
+## Novedades v3.2.1
+- **Subir la planilla desde Telegram**: mandale al bot el Excel (.xlsx o .xlsm) como archivo y se procesa igual que
+  con "Subir planilla" en la web. El bot responde con el resumen y avisa al resto de los chats suscriptos.
+  - Pueden subir los chats de `TELEGRAM_UPLOAD_CHATS`; si queda vacía, los de `TELEGRAM_ALLOWED_CHATS`.
+    Si las dos están vacías nadie puede subir (por seguridad).
+  - Límite de Telegram: 20 MB por archivo.
+
 
 ## Novedades v3.2.0
 - **Vista anual (año fiscal mayo–abril, ej. FY27 = may 2026 – abr 2027)** debajo del gráfico mensual: lo mismo que la
